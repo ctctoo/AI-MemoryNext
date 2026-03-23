@@ -1,0 +1,19 @@
+# config.yaml
+memory:
+  vector_db:
+    type: "chroma"  # 或 "faiss", "qdrant"
+    path: "./memory_db"
+    
+  sql_db:
+    type: "sqlite"  # 或 "postgresql", "mysql"
+    path: "./conversations.db"
+    
+  embedding:
+    model: "BAAI/bge-small-zh-v1.5"
+    device: "cuda"  # 或 "cpu"
+    
+  retrieval:
+    semantic_weight: 0.7
+    keyword_weight: 0.2
+    recency_weight: 0.1
+    max_memories: 5
